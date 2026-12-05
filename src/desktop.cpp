@@ -239,9 +239,10 @@ class $modify(PlayLayer) {
 		PlayLayer::startGame();
 	}
 
-	bool init(GJGameLevel* level, bool useReplay, bool dontCreateObjects) {
+	// GD 2.2091 removed the "useReplay" parameter
+	bool init(GJGameLevel* level, bool dontCreateObjects) {
 		WindowsZoomManager::get()->onResume();
-		return PlayLayer::init(level, useReplay, dontCreateObjects);
+		return PlayLayer::init(level, dontCreateObjects);
 	}
 };
 
